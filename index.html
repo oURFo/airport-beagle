@@ -1,0 +1,22 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover,user-scalable=no"><title>讓我聞一下！｜機場緝毒犬</title>
+<link rel="stylesheet" href="game.css">
+<body><div id="world"></div><canvas id="overlay"></canvas>
+<div id="hud" hidden>
+<div class="status glass"><b id="stage"></b><span id="remain"></span><span id="cash"></span></div>
+<div id="right"><button id="map" class="glass"><canvas id="radar" width="276" height="160"></canvas></button><button class="glass circle" id="pause">Ⅱ</button></div>
+<div id="tasks" class="glass"></div><div id="hint"></div><div id="msg"></div>
+<div id="controls" class="glass">
+<span><kbd>WASD</kbd> 移動</span><span><kbd id="cameraKey">右鍵拖曳</kbd> 轉向</span><span><kbd>左鍵</kbd> 或 <kbd>F</kbd> 咬擊</span><span><kbd>空白鍵</kbd> 跳躍</span><span><kbd>R</kbd> 回正</span><span><kbd>M</kbd> 地圖</span><span><kbd>Esc</kbd> 暫停</span>
+</div><div id="touchGuide" class="glass">左側搖桿移動　·　右側滑動轉向</div>
+<div id="pad"><i></i></div><button id="bite">咬！</button><button id="jump">跳躍</button>
+</div>
+<section id="menu">
+<header><div class="brand"><svg width="37" height="40" viewBox="0 0 40 44" fill="#ffca42"><path fill-rule="evenodd" d="M20 1L38 7V21Q36 35 20 43Q4 35 2 21V7ZM20 5L6 10V21Q7 32 20 39Q33 32 34 21V10Z"/><path d="M13 24Q20 12 27 24Q31 31 20 28Q9 31 13 24"/><ellipse cx="11" cy="19" rx="2.3" ry="3.4"/><ellipse cx="17" cy="14" rx="2.5" ry="3.5"/><ellipse cx="24" cy="14" rx="2.5" ry="3.5"/><ellipse cx="29" cy="19" rx="2.3" ry="3.4"/></svg><div>機場緝毒犬<small>TAIWAN CUSTOMS ・ K-9</small></div></div><button class="circle glass" id="sound" aria-label="音效"></button></header>
+<main><div class="eyebrow"><i></i> K-9 &nbsp; / &nbsp; BAGGAGE CLAIM</div>
+<h1>讓我<br><em>聞一下<span>!</span></em></h1>
+<div class="playrow"><button class="primary" id="start">開始勤務 <span>➜</span></button><button class="secondary" id="levels">選擇關卡</button></div>
+<div class="sub"><button id="guide">ⓘ　操作說明</button><button id="album">▧　勤務相簿</button></div></main>
+<footer><span>✈　臺灣國際機場　/　入境大廳</span><span>01 — 20　 <b id="stars"></b></span></footer></section>
+<section id="dialog" hidden></section>
+<script src="bundle.js"></script></body></html>
+
