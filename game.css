@@ -14,7 +14,7 @@
 #controls,#touchGuide{position:absolute;bottom:max(13px,env(safe-area-inset-bottom));left:50%;transform:translateX(-50%);display:flex;align-items:center;justify-content:center;gap:clamp(9px,1.5vw,24px);padding:12px 18px;font-size:14px;font-weight:700;white-space:nowrap;border-radius:14px;box-shadow:0 5px 20px #03101f30}
 #controls span{display:inline-flex;gap:6px;align-items:center}
 kbd{font:700 13px "Microsoft JhengHei",sans-serif;border-radius:5px;border:1px solid #a8b5c8;border-bottom-width:3px;background:#edf2f9;color:#16253c;padding:3px 7px;line-height:16px}
-#controls span:nth-child(3) kbd{background:#ffd25b;border-color:#da9c2a}
+#controls span:nth-child(4) kbd{background:#ffd25b;border-color:#da9c2a}
 #touchGuide{display:none}
 #hint{bottom:84px;font-size:14px}
 @media(max-width:910px){#controls{flex-wrap:wrap;width:96%;gap:7px 14px;padding:8px;font-size:12px}#controls kbd{font-size:11px;padding:2px 5px}#hint{bottom:98px}}
@@ -22,3 +22,6 @@ kbd{font:700 13px "Microsoft JhengHei",sans-serif;border-radius:5px;border:1px s
 @media(pointer:fine){#pad,#bite,#jump{display:none}}
 @media(pointer:coarse){#controls{display:none}#touchGuide{display:flex;font-size:12px;padding:6px 10px;bottom:max(5px,env(safe-area-inset-bottom))}#hint{bottom:22%;padding:7px 10px}#jump{bottom:132px;right:65px}#bite{bottom:42px}#pad{bottom:46px}}
 @media(pointer:coarse) and (max-height:500px){#hint{bottom:45px;max-width:48%}#jump{right:106px;bottom:87px}#bite{bottom:21px;right:14px}#pad{bottom:24px;left:20px}#tasks{top:55px}#msg{top:14%}}
+@media (min-width:911px) and (max-width:1130px){#controls{gap:10px;padding:9px 12px;font-size:13px}#controls span{gap:4px}#controls kbd{padding:2px 5px;font-size:12px}}
+@media (max-width:910px) and (pointer:fine){#controls{gap:6px 11px}#hint{bottom:104px}}
+
