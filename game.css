@@ -29,3 +29,29 @@ kbd{font:700 13px "Microsoft JhengHei",sans-serif;border-radius:5px;border:1px s
 #menu .sub button{letter-spacing:.08em}#menu button{white-space:nowrap}
 @media(max-width:360px){#menu .primary span{margin-left:10px}#menu .playrow{gap:8px}#menu .primary,#menu .secondary{padding-inline:12px}}
 @media(max-height:350px){#menu main{margin-top:14vh}#menu h1{font-size:13vh}#menu .sub{margin-top:10px}}
+#voice,#bark{position:absolute;display:flex;align-items:center;justify-content:center}
+#voice{top:112px;right:16px;font-size:13px;gap:5px;padding:8px 12px;border-radius:20px;letter-spacing:1px}
+#voice[aria-pressed=true]{background:#075d51;border-color:#80ffd9;color:#ceffec}
+#bark{right:28px;bottom:105px;width:72px;height:72px;flex-direction:column;border-radius:50%;font-size:25px;line-height:1.1;background:linear-gradient(#197790,#104361);border:3px solid #b0f3ff;color:#fff;box-shadow:0 3px 9px #001b3066}
+#bark small{margin:3px 0 0;color:#dcfaff;font-size:12px;letter-spacing:0}
+#bark.cooling{background:#102639dc;border-color:#aebdc7;color:#cedde4}
+@media(pointer:coarse){
+ #voice{top:71px;right:9px;padding:7px 9px;font-size:12px}
+ #bark{width:60px;height:60px;right:93px;bottom:110px;font-size:20px}
+ #bark small:empty{display:none}
+ #jump{right:17px;bottom:138px}
+ #bite{right:20px;bottom:44px}
+ #hint{bottom:max(205px,24%)}
+}
+@media(pointer:coarse) and (max-height:500px){
+ #jump{right:105px;bottom:77px}
+ #bark{right:18px;bottom:114px}
+ #bite{bottom:21px;right:14px}
+ #hint{bottom:45px;max-width:42%}
+ #voice{top:67px}
+}
+@media(pointer:coarse) and (max-height:360px){
+ #voice{top:9px;right:146px}
+ #jump{right:95px;bottom:84px;width:54px;height:54px}
+ #bark{width:54px;height:54px}
+}
